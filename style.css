@@ -1,0 +1,127 @@
+
+/* General Page Design */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8c8dc, #d8b4fe, #c4b5fd);
+    color: #3b245b;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+/* Headings */
+h1 {
+    color: #702b91;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #8036a5;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+h3 {
+    margin: 20px 0;
+    color: #702b91;
+}
+
+/* Forms - Glass Effect */
+form {
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(80, 30, 120, 0.15);
+    text-align: center;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5b5e8;
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.8);
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #a855f7;
+    box-shadow: 0 0 8px rgba(168, 85, 247, 0.3);
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #c026d3, #7c3aed);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(124, 58, 237, 0.3);
+}
+
+/* Links */
+a {
+    color: #8526a8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #c026d3;
+    text-decoration: underline;
+}
+
+/* Paragraphs */
+p {
+    margin: 12px 0;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* Horizontal Line */
+hr {
+    width: 80%;
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid rgba(112, 43, 145, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    form {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
