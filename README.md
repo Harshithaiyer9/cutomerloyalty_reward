@@ -5,19 +5,29 @@ A web application for a factory that allows customers to earn loyalty points by 
 2. Features
 Customer:
 Register and log in.
+
 Enter product codes and earn 10 points per valid code.
+
 View available rewards.
+
 Redeem rewards using points.
+
 View transaction history.
+
 Admin:
 Admin login and dashboard.
+
 Generate unique product codes.
+
 Add, edit, activate and deactivate rewards.
+
 View and block/unblock customers.
+
 Manage redemption requests.
+
 Cancel requests and refund points.
 
-3. Technologies Used
+4. Technologies Used
 Frontend: HTML, CSS, JavaScript
 Backend: PHP
 Database: MySQL
@@ -25,7 +35,7 @@ Server: XAMPP
 Editor: Visual Studio Code
 Version Control: Git and GitHub
 
-4. Database
+5. Database
 Database name: customer_loyalty_rewards
 
 Tables:
