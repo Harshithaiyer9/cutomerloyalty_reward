@@ -1,0 +1,15 @@
+manual test is done-
+1.Register a customer-Account is created-pass
+2.Register again with same email-Duplicate registration is rejected-pass
+3.Log in as customer	Customer-dashboard opens-pass
+4.Enter an invalid product code-Error message appears-pass
+5.Generate a code as admin-Unique code is generated-pass
+6.Redeem that code as customer-10 points are added-pass
+7.Redeem the same code again-Reuse is rejected-pass
+8.Open rewards page-Available rewards appear-pass
+9.Redeem a reward with sufficient points-Points are deducted-pass
+10.Open transaction history-Earned and redeemed points appear-pass
+11.Log in as admin-Admin dashboard opens-pass
+12.Block a customer-That customer cannot log in-pass
+13.Cancel a redemption-Points are refunded-pass
+14.Log out-User returns to login page-pass
